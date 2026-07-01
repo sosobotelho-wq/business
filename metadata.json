@@ -1,0 +1,6 @@
+{
+  "name": "COO Resin Jewelry OS",
+  "description": "Sistema operacional completo para gerenciamento, estruturação e progresso de uma startup de joias de resina sob a liderança de um COO de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
